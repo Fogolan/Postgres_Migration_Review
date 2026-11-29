@@ -1,0 +1,28 @@
+{
+  "name": "postgres-migration-review",
+  "displayName": "Postgres Migration Review",
+  "version": "0.1.0",
+  "description": "Review changed Prisma SQL migrations before merging. Flag data loss, PostgreSQL locks, and migration history changes with file and line references.",
+  "author": {
+    "name": "Fogolan"
+  },
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "Prisma Migrate",
+    "PostgreSQL migration",
+    "SQL review",
+    "database migration",
+    "database locks",
+    "schema changes",
+    "pull request review",
+    "staged migrations"
+  ],
+  "classification": {
+    "object_acted_on": [
+      "code"
+    ],
+    "work_department": "engineering",
+    "subject": "computing"
+  }
+}
