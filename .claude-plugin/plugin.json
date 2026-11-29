@@ -8,6 +8,10 @@
   },
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
+  "repository": "https://github.com/Fogolan/Postgres_Migration_Review",
+  "documentationUrl": "https://github.com/Fogolan/Postgres_Migration_Review/blob/main/README.md",
+  "supportUrl": "https://github.com/Fogolan/Postgres_Migration_Review/issues",
+  "privacyPolicyUrl": "https://github.com/Fogolan/Postgres_Migration_Review/blob/main/PRIVACY.md",
   "keywords": [
     "Prisma Migrate",
     "PostgreSQL migration",
