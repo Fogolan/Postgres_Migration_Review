@@ -1,7 +1,7 @@
 {
   "name": "postgres-migration-review",
   "displayName": "Postgres Migration Review",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Review changed Prisma SQL migrations before merging. Flag data loss, PostgreSQL locks, and migration history changes with file and line references.",
   "author": {
     "name": "Fogolan"
